@@ -1999,7 +1999,7 @@
       </trans-unit>
       <trans-unit id="2813837590488774096" datatype="html">
         <source>Post to Ghostfolio on X (formerly Twitter)</source>
-        <target state="translated">Написать о Ghostfolio в X (ранее Twitter)</target>
+        <target state="translated">Написать команде Ghostfolio в X (ранее Twitter)</target>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/client/src/app/pages/about/overview/about-overview-page.html</context>
           <context context-type="linenumber">85</context>
